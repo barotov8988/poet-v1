@@ -1,0 +1,46 @@
+========================================
+КОМАНДЫ ДЛЯ ОТПРАВКИ НА GITHUB
+Скопируйте и выполните по порядку
+========================================
+
+1. Перейдите в папку проекта:
+cd "C:\Users\Azimjon\Downloads\Poeti-main\Poeti-main"
+
+2. Инициализация Git:
+git init
+
+3. Добавление remote репозитория:
+git remote add origin https://github.com/barotov8988/umarihayom.git
+
+(Если remote уже существует, используйте вместо этого:
+git remote set-url origin https://github.com/barotov8988/umarihayom.git)
+
+4. Добавление всех файлов:
+git add .
+
+5. Создание коммита:
+git commit -m "Initial commit"
+
+6. Установка ветки main:
+git branch -M main
+
+7. Отправка на GitHub:
+git push -u origin main
+
+========================================
+ВАЖНО: При первом push GitHub запросит:
+- Username: barotov8988
+- Password: ВАШ PERSONAL ACCESS TOKEN (не пароль!)
+========================================
+
+Если возникла ошибка "remote origin already exists":
+git remote remove origin
+git remote add origin https://github.com/barotov8988/umarihayom.git
+
+Если репозиторий на GitHub не пустой:
+git push -u origin main --force
+
+(Используйте --force только если уверены!)
+
+
+
